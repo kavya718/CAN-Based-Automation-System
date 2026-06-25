@@ -1,31 +1,37 @@
-# CAN Based Automation System
+# 🚗 CAN-Based Automotive Dashboard
 
-A CAN (Controller Area Network) based automation system developed in C for reliable communication between multiple embedded devices.
+An embedded automotive dashboard system built using the **Controller Area Network (CAN)** protocol for reliable communication between multiple electronic control units (ECUs). The system displays real-time vehicle information and simulates automotive controls using CAN bus communication.
 
-## Features
-- CAN message transmission and reception
-- Real-time device communication
-- Multi-node networking support
-- Error detection and handling
-- Efficient data transfer
+## ✨ Features
 
-## Technologies Used
-- C Programming
-- Embedded Systems
-- CAN Protocol
-- Microcontroller Communication
+🚘 **CAN Bus Communication** – Enables reliable data exchange between multiple nodes
 
-## Applications
-- Industrial automation
-- Automotive systems
-- Smart control systems
-- Embedded networking
+📟 **Real-Time Dashboard Display** – Displays vehicle information such as speed, status, and sensor data
 
-## Advantages
-- High-speed communication
-- Reliable data transfer
-- Reduced wiring complexity
-- Robust error handling
+🎛️ **Switch-Based Controls** – Simulates automotive functions using input switches
 
-## Author
-Kavya P
+⚡ **Real-Time Data Transmission** – Provides fast and efficient communication over the CAN bus
+
+🔄 **Message Prioritization** – Implements CAN arbitration for priority-based message transmission
+
+📡 **UART Debugging** – Displays communication logs through serial communication
+
+🧩 **Modular Design** – Separate modules for CAN communication, dashboard display, switch handling, and peripherals
+
+## 🛠️ Core Concepts Covered
+
+CAN Protocol
+
+Embedded C
+
+Microcontroller Programming
+
+CAN Bus Communication
+
+UART Communication
+
+Interrupt Handling
+
+Real-Time Embedded Systems
+
+Sensor & Peripheral Interfacing
